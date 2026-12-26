@@ -8,5 +8,12 @@
     "percentToQualify": "52",
     "password": "e",
     "records": [
+        {
+            "user":"pancake",
+            "link":"https://youtu.be/VPFh2CtXDu8?si=p4uZyE3ip_-LE5KM",
+            "percent":100,
+            "hz":60
+        }
     ]
 }
+    
