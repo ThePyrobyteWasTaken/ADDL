@@ -8,5 +8,11 @@
     "percentToQualify": "56",
     "password": "e",
     "records": [
+        {
+            "user":"Flip13298",
+            "link":"https://www.youtube.com/watch?v=ZymUa9W4Qh4",
+            "percent":100,
+            "hz":240
+        }
     ]
 }
