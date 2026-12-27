@@ -8,5 +8,11 @@
     "percentToQualify": "48",
     "password": "e",
     "records": [
+        {
+            "user":"Dummy",
+            "link":"https://www.youtube.com/watch?v=j3l6-uZnJQU",
+            "percent":100,
+            "hz":240
+        }
     ]
 }
