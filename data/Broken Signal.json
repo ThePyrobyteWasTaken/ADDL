@@ -8,5 +8,11 @@
     "percentToQualify": "48",
     "password": "e",
     "records": [
+        {
+        "user":"kozel",
+        "link":"https://youtu.be/wzYlJS-UYIo",
+        "percent":100,
+        "hz":240
+        }
     ]
 }
